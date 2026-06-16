@@ -1,0 +1,16 @@
+{
+  "name": "smartlink-hub",
+  "version": "1.0.0",
+  "description": "SmartLink AI Business Hub - Full Stack SaaS",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "start-backend": "cd backend && node server.js",
+    "start-frontend": "cd frontend && npx vite --port 3000",
+    "dev": "concurrently \"npm run start-backend\" \"npm run start-frontend\"",
+    "seed": "cd backend && node seed.js",
+    "setup": "npm run install-all && npm run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
